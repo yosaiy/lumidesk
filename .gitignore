@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Sensitive runtime data (sessions, cookies, proxies, webhooks, PIN hashes, farm logs)
+data/
+accounts.json
+accounts.json.*.tmp
+reports.json
+reports.json.*.tmp
+chrome-engine/
+profiles/
+engines/
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs & OS/editor clutter
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
